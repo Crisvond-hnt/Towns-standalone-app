@@ -1,0 +1,67 @@
+{
+  "name": "towns-messaging-app",
+  "description": "A beautiful, modern messaging application built with the Towns Protocol SDK",
+  "version": "1.0.0",
+  "type": "module",
+  "private": false,
+  "author": {
+    "name": "Crisvond",
+    "url": "https://github.com/Crisvond-hnt"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Crisvond-hnt/Towns-standalone-app.git"
+  },
+  "homepage": "https://github.com/Crisvond-hnt/Towns-standalone-app#readme",
+  "bugs": {
+    "url": "https://github.com/Crisvond-hnt/Towns-standalone-app/issues"
+  },
+  "keywords": [
+    "towns-protocol",
+    "messaging",
+    "decentralized",
+    "web3",
+    "chat",
+    "react",
+    "typescript",
+    "ethereum"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "start": "yarn dev",
+    "postinstall": "node fix-all-imports.cjs"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "^2.3.1",
+    "@connectrpc/connect": "^2.0.2",
+    "@connectrpc/connect-node": "^2.0.2",
+    "@connectrpc/connect-web": "^2.0.2",
+    "@towns-protocol/react-sdk": "latest",
+    "@towns-protocol/sdk": "latest",
+    "ethers": "^5.7.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.30.1",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "eslint": "^9.30.1",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.3.0",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "^8.35.1",
+    "vite": "^7.0.4",
+    "vite-plugin-node-polyfills": "latest"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "yarn": ">=1.22.0"
+  }
+}
